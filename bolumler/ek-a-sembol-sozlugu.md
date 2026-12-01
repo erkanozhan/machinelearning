@@ -40,6 +40,8 @@
 | $\pi$ | pi | Pi sayısı ≈ 3.14159 (Gauss yoğunluğunda); $\prod$ çarpım işaretiyle karıştırılmamalıdır | 11.4 |
 | $H(S)$ | ha es | Entropi | 12.2 |
 | $IG$ | bilgi kazancı | Information gain | 12.2 |
+| $Gini(S)$ | gini es | Gini safsızlığı: rastgele çekilen iki örneğin farklı sınıftan çıkma olasılığı | 12.2 |
+| $\Delta Gini$ | delta gini | Gini kazancı: bölmeden önceki ve sonraki Gini farkı | 12.2 |
 | $\lVert \mathbf{w} \rVert$ | norm | Vektör uzunluğu | 13.2 |
 | $\mathbf{w}$, $b$ | dabılyu, be | Ağırlık vektörü, sapma (bias) | 13.2 |
 | $\mathbf{w}\cdot\mathbf{x}$ | dabılyu nokta iks | İç çarpım: $\sum_j w_j x_j$ | 13.2 |
