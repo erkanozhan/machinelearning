@@ -9,7 +9,7 @@ CRISP-DM'in resmî aşama adları bu notta kullanılan adlardan biraz farklıdı
 | Bu nottaki adım | CRISP-DM aşaması |
 | :--- | :--- |
 | Adım 1 – Problemi anlamak ve tanımlamak | İş anlayışı (*Business Understanding*) |
-| Adım 2 – Veri toplama ve yönetimi | Veri anlayışı (*Data Understanding*) |
+| Adım 2 – Veri toplama ve yönetimi (veri koleksiyonu oluşturma) | Veri anlayışı (*Data Understanding*) |
 | Adım 3 – Veri temizleme ve hazırlama | Veri hazırlama (*Data Preparation*) |
 | Adım 4 – Modelleme | Modelleme (*Modeling*) |
 | Adım 5 – Değerlendirme ve iyileştirme | Değerlendirme (*Evaluation*) |
@@ -29,7 +29,9 @@ Makine öğrenmesi özellikle şu durumlarda uygundur:
 - **Veri büyük ve dinamikse:** Çok sayıda girdisi olan, sürekli değişen sistemler (borsa, trafik).
 - **Gizli örüntüler aranıyorsa:** İlk bakışta görünmeyen ilişkiler (dolandırıcılık tespiti).
 
-## Adım 2 – Veri Toplama ve Yönetimi
+## Adım 2 – Veri Toplama ve Yönetimi (Veri Koleksiyonu Oluşturma)
+
+**Veri toplama** (İng. *data collection*; "veri koleksiyonu oluşturma" olarak da geçer) ve **veri yönetimi** (İng. *data management*) adımında, problemi çözmek için hangi verilere ihtiyaç olduğu, bu verilerin türü, nereden toplanacağı ve nasıl saklanacağı belirlenir.
 
 Bu aşama genellikle **alan uzmanlarıyla** (doktor, bankacı, mühendis) birlikte yürütülür.
 - **Hangi veriler?** Problemi çözmek için hangi değişkenler (öznitelikler) önemli?
