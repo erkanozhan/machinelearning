@@ -231,6 +231,8 @@ print(pd.get_dummies(df, columns=["sehir"], dtype=int))     # Her şehir için 0
 
 **Gruplama (binning / discretization):** Sayısal bir özniteliği aralıklara bölmek. *Örnek:* Gelir → "Düşük (0–10 000)", "Orta (10 001–20 000)", "Yüksek (20 001+)". Bazı algoritmalar (ör. klasik Naive Bayes, Apriori) kategorik veri ister; ayrıca gruplama, belirli aralıklardaki davranış değişimini yakalamaya yardımcı olabilir. WEKA'da: `Discretize` filtresi.
 
+> **Metin verisinin sayıya dönüştürülmesi (metin madenciliği):** Metinler de modele verilmeden önce sayıya çevrilir. Standart ön işleme adımları şunlardır: **küçük harfe çevirme**; noktalama işaretlerinin ve **sayısal karakterlerin temizlenmesi**; "ve, ile, bu" gibi anlamı zayıf **durak kelimelerin** (İng. *stop words*) çıkarılması; **kelime kökü bulma** (İng. *stemming*: "kitaplarımızdan" → "kitap"; Türkçede Zemberek gibi araçlarla); aynı metinlerin **tekilleştirilmesi**; son olarak her metnin kelime sayılarından oluşan bir **vektöre dönüştürülmesi** (kelime torbası, TF-IDF). WEKA'da: `filters → unsupervised → attribute → StringToWordVector`.
+
 ## 5.7 Uygulama Senaryosu: Kredi Riski Tahmini
 
 Bir bankada, kredi başvurusu yapan müşterinin borcunu zamanında ödeyip ödemeyeceğini ("kredi riski") tahmin etmek istiyoruz.
