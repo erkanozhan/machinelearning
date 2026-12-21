@@ -98,6 +98,8 @@ En basit hâliyle bir makine öğrenmesi sistemi, girdiyi alıp bir **model** ar
 
 Bilgisayar için **öğrenme**, modelin içindeki ayarlanabilir sayıları (**parametreleri**; İng. *parameters*; Yun. *para*: "yanında" + *metron*: "ölçü") veriye bakarak, tahmin hatasını en aza indirecek şekilde ayarlama sürecidir. Bu sürece **eğitim** (İng. *training*; Lat. *trahere*: "çekmek, yönlendirmek") denir. İyi eğitilmiş bir model, daha önce **hiç görmediği** verilere de doğru tahminler yapabilir; bu yeteneğe **genelleme** (İng. *generalization*; Lat. *generalis*: "genele, bütün türe ait") denir.
 
+> **Neden bilgisayar?** Bilgiyi, tecrübeyi başka birine aktarmanın, yani öğretmenin en temel şartı **çift yönlü iletişimdir**: Öğreten bilgiyi verir, öğrenen ise ne anladığını geri bildirir ve öğreten buna göre düzeltme yapar. Öğrenen makineleri başka makineler yerine bilgisayarlarla geliştirmemizin nedeni de budur: Bilgisayarlar **dil kullanır**. Onlara programlama dilleriyle talimat ve veri verebilir, ürettikleri sonuçları da okuyabiliriz. Bir çamaşır makinesiyle bu şekilde karşılıklı konuşamayız; bilgisayarla ise veri verip sonucu görmek ve hataya göre modeli düzeltmek mümkündür.
+
 > **Dikkat:** Modellerin ürettiği sonuçlar **kesin değil, olasılıksaldır**. "Bu e-posta %97 olasılıkla spam" demek, bazen yanılacağımızı da kabul etmek demektir.
 
 ## 1.6 Avantajlar ve Dezavantajlar
