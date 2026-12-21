@@ -117,7 +117,7 @@ Topluluk algoritmaları Classify → Choose → **`meta`** klasöründedir.
 2. **AdaBoost:** `meta → AdaBoostM1`. `classifier = DecisionStump` (varsayılan; tek soruluk zayıf öğrenici), `numIterations` = tur sayısı.
 3. **Random Forest:** `trees → RandomForest`. `numIterations` = ağaç sayısı (varsayılan 100).
 4. **Stacking:** `meta → Stacking`. `classifiers` listesine `J48`, `NaiveBayes`, `IBk` ekleyin; `metaClassifier = functions → Logistic`.
-5. **Vote:** `meta → Vote`. Farklı modellerin basit çoğunluk oyu (meta-model yok).
+5. **Vote:** `meta → Vote`. Farklı modellerin tahminlerini meta-model kullanmadan birleştirir. Birleştirme kuralı `combinationRule` ayarıyla seçilir: **olasılıkların ortalaması** (varsayılan), **olasılıkların çarpımı**, **çoğunluk oyu**, **en düşük olasılık** ve **en yüksek olasılık**; regresyonda ayrıca **ortanca (medyan)**.
 
 **Regresyon (`cpu.arff`):** Referans `trees → M5P`. Ardından `meta → Bagging` (classifier = M5P veya REPTree), `meta → AdditiveRegression` (regresyon için boosting; classifier = DecisionStump veya REPTree), `meta → Stacking` (base: LinearRegression + M5P, meta: LinearRegression). MAE, RMSE ve korelasyon değerlerini bir tabloda karşılaştırın.
 
