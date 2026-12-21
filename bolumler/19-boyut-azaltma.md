@@ -9,7 +9,7 @@ Boyut azaltmanın amaçları:
 - **Verimlilik:** Eğitim süresini, bellek ve depolama ihtiyacını azaltmak.
 - **Yorumlanabilirlik ve görselleştirme:** 2–3 boyuta indirip veriyi gözle incelemek.
 
-İki temel yol vardır:
+Öznitelik sayısını düşürmeye **boyut azaltma** ya da **öznitelik azaltma** (İng. *dimensionality reduction*, *feature reduction*) denir. Bunun iki temel yolu vardır:
 
 | **Öznitelik Seçimi (Feature Selection)** | **Öznitelik Çıkarımı (Feature Extraction)** |
 | :--- | :--- |
