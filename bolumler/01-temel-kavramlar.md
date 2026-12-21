@@ -84,7 +84,7 @@ Dikkat edilirse **Wisdom**, tek bir algoritmanın çıktısı değildir. Stok bi
 
 ## 1.4 Makine Öğrenmesiyle İlişkili Disiplinler
 
-Makine öğrenmesi tek başına bir ada değildir. Temelini **istatistik** (İng. *statistics*; Yeni Lat. *statisticum*: "devlet işleriyle ilgili", Lat. *status*: "durum, devlet") ve **matematik** (İng. *mathematics*; Yun. *mathēma*: "öğrenilen şey") oluşturur; uygulaması **bilgisayar bilimleri** ve **mühendislik** gerektirir. Matematiğin özellikle üç alanı önemlidir: **lineer cebir** (İng. *linear algebra*; Lat. *linearis*: "çizgiye ait"), **olasılık** (İng. *probability*; Lat. *probabilis*: "kanıtlanabilir, akla yatkın") ve **optimizasyon**.
+Makine öğrenmesi tek başına bir ada değildir. Temelini **istatistik** (İng. *statistics*; Yeni Lat. *statisticum*: "devlet işleriyle ilgili", Lat. *status*: "durum, devlet") ve **matematik** (İng. *mathematics*; Yun. *mathēma*: "öğrenilen şey") oluşturur; uygulaması **bilgisayar bilimleri** ve **mühendislik** gerektirir. Matematiğin özellikle üç alanı önemlidir: **lineer cebir** (İng. *linear algebra*; Lat. *linearis*: "çizgiye ait"), **olasılık** (İng. *probability*; Lat. *probabilis*: "kanıtlanabilir, akla yatkın") ve **optimizasyon**. Veri çok büyüdüğünde, tek bir bilgisayarın belleği ve işlemcisi yetmez. Bu durumda **yüksek başarımlı hesaplama** (İng. *High Performance Computing – HPC*) disiplinine başvurulur: İş, çok çekirdekli işlemcilere, grafik işlemcilere (GPU) veya birçok bilgisayardan oluşan kümelere bölünerek paralel yürütülür.
 
 <p align="center"><img src="../images/diyagramlar/01_ml_ve_iliskili_disiplinler.svg" alt="Makine öğrenmesi, yapay sinir ağları ve derin öğrenmenin yapay zekâ içindeki yeri ve ilişkili disiplinler"></p>
 
