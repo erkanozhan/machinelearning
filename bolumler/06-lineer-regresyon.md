@@ -160,6 +160,8 @@ $$
 | $\theta_j$ | "teta j" | $x_j$'nin katsayısı: **diğer öznitelikler sabitken** $x_j$ bir birim artınca $\hat{y}$'deki değişim |
 | $d$ | "de" | Öznitelik sayısı |
 
+> **Tahmindeki değişim:** Öznitelikler birlikte değiştiğinde tahmin ne kadar değişir? Her özniteliğin değişimi ($\Delta x_j$) kendi katsayısıyla çarpılıp toplanır: $\Delta\hat{y} = \theta_1 \Delta x_1 + \theta_2 \Delta x_2 + \cdots + \theta_d \Delta x_d$. Sabit terim $\theta_0$ değişmediği için toplamda yer almaz. Bu ifade, modelin tahmin ettiği çıktının **seviyesinin** ne kadar yükselip alçaldığını gösterir. *Örnek:* $\theta_1 = 2$ (bin TL/m²) ve $\theta_2 = -5$ (bin TL/yaş) ise 10 m² büyük ama 2 yaş daha eski bir evin tahmini fiyatı $2 \cdot 10 + (-5) \cdot 2 = 10$ bin TL artar.
+
 Tek öznitelikte model bir **doğru**, iki öznitelikte bir **düzlem**, daha fazlasında ise bir **hiperdüzlemdir** (İng. *hyperplane*). Model "lineer" olarak adlandırılır çünkü **parametrelere göre** doğrusaldır: her öznitelik bir katsayıyla çarpılıp toplanır.
 
 <details>
