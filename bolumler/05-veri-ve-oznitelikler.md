@@ -181,8 +181,8 @@ Bir doktorun doğru teşhis için ateşe, tansiyona ve tahlil sonuçlarına bakm
 
 - **Temel öznitelikler:** Veride doğrudan bulunan özellikler. Seçiminde **alan uzmanının** görüşü altın değerindedir.
 - **Türetilmiş öznitelikler:** Mevcut özelliklerden yeni ve daha anlamlı bilgi üretmek. *Örnek:* "Doğum tarihi"nden "yaş"; "en" ve "boy"dan "alan = en × boy"; "kilo" ve "boy"dan **vücut kitle indeksi** $= \text{kilo}/\text{boy}^2$.
-- **Etkileşim öznitelikleri:** Tek başına zayıf iki özellik birlikte güçlü olabilir. *Örnek:* Bir reklamın tıklanmasında "akşam saati **ve** mobil cihaz" birleşimi.
-- **Gereksiz (redundant) öznitelikler:** Aynı bilgiyi tekrar edenler ("doğum tarihi" ve "yaş" birlikte). Birini çıkarmak modeli sadeleştirir.
+- **Etkileşim öznitelikleri (ortak etki):** Tek başına zayıf iki özellik birlikte güçlü olabilir. *Örnek:* Bir reklamın tıklanmasında "akşam saati **ve** mobil cihaz" birleşimi.
+- **Gereksiz (redundant) öznitelikler (tekrarlayan etki):** Aynı bilgiyi tekrar edenler ("doğum tarihi" ve "yaş" birlikte). Birini çıkarmak modeli sadeleştirir.
 
 Kısacası, bir modelin ne kadar "akıllı" olacağı ona verdiğimiz bilginin kalitesiyle doğrudan ilişkilidir. Ham veriyi zenginleştirmek ve en iyi temsilini bulmak bu işin hem bilimi hem sanatıdır. Otomatik öznitelik seçimi yöntemleri [Bölüm 19](19-boyut-azaltma.md)'dadır.
 
