@@ -20,6 +20,8 @@ Tahmin (İng. *prediction*; Lat. *praedicere*: "önceden söylemek") edilen çı
 | Örnek | Kredi başvurusu **onay / ret** | Yarınki **sıcaklık kaç °C?** |
 | Örnek | Hastada **diyabet var / yok** | Bir öğrencinin **sınav notu** |
 
+**Zaman serisi analizi** (İng. *time series analysis*), regresyonun özel bir hâlidir: Veri **zaman sırasına göre** dizilmiştir (günlük, aylık, yıllık) ve amaç geçmiş değerlere bakarak **gelecekteki değerleri** tahmin etmektir. *Örnek:* Bir şehrin son 10 yıllık aylık elektrik tüketimine bakarak gelecek yılın her ayında ne kadar elektrik tüketileceğini tahmin etmek. Bu tür veride örnekler birbirinden bağımsız değildir; bugünün değeri dünküne bağlıdır. Bu yüzden veri rastgele karıştırılarak eğitim ve test olarak ayrılmaz: Geçmiş eğitim, gelecek test için kullanılır.
+
 ## 3.2 Denetimsiz Öğrenme (Unsupervised Learning)
 
 Bir çocuğa farklı renk ve şekillerde oyuncaklarla dolu bir kutu verildiğini ve bunları benzerliklerine göre gruplaması istendiğini düşünelim. Hangi oyuncağın ne olduğunu ya da kaç grup olması gerektiğini söyleyen kimse yoktur. Çocuk, oyuncakların renklerine, boyutlarına ve şekillerine bakarak kendi gruplarını oluşturur.
