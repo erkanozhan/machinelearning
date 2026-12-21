@@ -201,7 +201,7 @@ Benzer şekilde $\log(x)$, $\sqrt{x}$, $x_1 \cdot x_2$ (etkileşim) gibi dönü�
 
 ## 6.7 Varsayımlar, Avantajlar ve Sınırlılıklar
 
-**Avantajlar:** Teorisi çok iyi bilinir; hızlıdır; katsayılar doğrudan yorumlanabilir ("hangi faktör sonucu ne kadar etkiliyor?"); yüz binlerce öznitelikle bile kolayca eğitilir; çoğu problemde güçlü bir **başlangıç modeli (baseline)** sunar.
+**Avantajlar:** Teorisi çok iyi bilinir; hızlıdır; katsayılar doğrudan yorumlanabilir ("hangi faktör sonucu ne kadar etkiliyor?"); yüz binlerce öznitelikle bile kolayca eğitilir; çoğu problemde güçlü bir **başlangıç modeli (baseline)** sunar. Ayrıca değişkenler arasındaki **ilişkinin analizinde** kullanılır; **parametre tahmini kolaydır** (en küçük kareler ile kapalı formda bulunur); ihtiyaç duyulursa $x^2$, $\log x$ gibi **geçici (ara) değişkenler** tanımlanarak eğrisel ilişkiler de modellenebilir (Bölüm 6.6).
 
 **Sınırlılıklar ve varsayımlar** (İleri Seviye):
 1. **Doğrusallık:** Girdi ile çıktı arasındaki ilişki (dönüşümlerden sonra) doğrusal olmalı.
