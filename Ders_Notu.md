@@ -64,7 +64,7 @@ Not, her bölüm ayrı bir sayfa olacak şekilde bölümlere ayrılmıştır. He
 16. [Topluluk Öğrenmesi](bolumler/16-topluluk-ogrenmesi.md)
 17. [Kümeleme](bolumler/17-kumeleme.md)
 18. [Birliktelik Kuralları](bolumler/18-birliktelik-kurallari.md)
-19. [Boyut Azaltma: PCA ve Öznitelik Seçimi](bolumler/19-boyut-azaltma.md)
+19. [Boyut Azaltma: Öznitelik Çıkarımı (PCA) ve Öznitelik Seçimi](bolumler/19-boyut-azaltma.md)
 20. [Optimizasyon ve Hiperparametre Ayarlama](bolumler/20-optimizasyon-hiperparametre.md)
 21. [Veri Sızıntısı](bolumler/21-veri-sizintisi.md)
 22. [Dengesiz Veri ve Maliyete Duyarlı Öğrenme](bolumler/22-dengesiz-veri.md)

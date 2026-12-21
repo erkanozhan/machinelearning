@@ -230,4 +230,4 @@ print(kurallar[["antecedents", "consequents", "support", "confidence", "lift"]]
 
 ---
 
-[← 17. Kümeleme](17-kumeleme.md) · [İçindekiler](../Ders_Notu.md) · [19. Boyut Azaltma: PCA ve Öznitelik Seçimi →](19-boyut-azaltma.md)
+[← 17. Kümeleme](17-kumeleme.md) · [İçindekiler](../Ders_Notu.md) · [19. Boyut Azaltma: Öznitelik Çıkarımı (PCA) ve Öznitelik Seçimi →](19-boyut-azaltma.md)

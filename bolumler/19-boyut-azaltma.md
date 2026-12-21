@@ -1,4 +1,4 @@
-# 19. Boyut Azaltma: PCA ve Öznitelik Seçimi
+# 19. Boyut Azaltma: Öznitelik Çıkarımı (PCA) ve Öznitelik Seçimi
 
 ## 19.1 Neden Boyut Azaltırız?
 
@@ -17,7 +17,15 @@ Boyut azaltmanın amaçları:
 | Özniteliklerin anlamı korunur (yorumlanabilir) | Yeni özniteliklerin doğrudan fiziksel anlamı yoktur |
 | Örnek: Bilgi kazancı ile sıralama, CFS, RFE, Lasso | Örnek: **PCA**, LDA, t-SNE, UMAP, otokodlayıcılar |
 
-## 19.2 Temel Bileşen Analizi (PCA)
+> **Örnek:** Bir öğrencinin dersi geçip geçmeyeceğini tahmin etmek için elimizde şu 6 öznitelik var: vize, final, ödev, devam, boy, ayakkabı numarası.
+> - **Öznitelik seçimiyle:** Boy ve ayakkabı numarası sonuçla ilgisiz olduğu için atılır; vize, final, ödev ve devam **olduğu gibi** kalır. Kalan sütunların adı ve anlamı değişmez: "Model vize notuna bakıyor" diyebiliriz.
+> - **Öznitelik çıkarımıyla (PCA):** Vize, final ve ödev birbiriyle ilişkili olduğu için PCA bu üçünü **birleştirerek** tek bir yeni sütun üretir; buna kabaca "genel başarı" diyebiliriz. Yeni sütun hiçbir orijinal notun kendisi değildir, üçünün ağırlıklı karışımıdır.
+>
+> Bir başka örnek: 100×100 piksellik bir yüz fotoğrafında 10 000 öznitelik (piksel) vardır. Hangi pikselleri tutacağımızı **seçmek** anlamsızdır. Bunun yerine PCA, pikselleri birleştirip "yüzün genel aydınlığı", "yüz şekli" gibi birkaç yüz bileşen **çıkarır**.
+>
+> Kısacası iki yol PCA'nın değil, **boyut azaltmanın** yollarıdır. PCA, ikinci yolun, yani öznitelik çıkarımının **en bilinen yöntemidir**.
+
+## 19.2 Öznitelik Çıkarımı: Temel Bileşen Analizi (PCA)
 
 PCA, birbiriyle **ilişkili (korelasyonlu)** çok sayıdaki değişkeni, aralarında ilişki olmayan ve verideki **değişimi (varyansı) en iyi açıklayan** daha az sayıda yeni değişkene dönüştürür. Bu yeni değişkenlere **temel bileşenler** (İng. *principal components*; Lat. *principalis*: "birincil", *componere*: "bir araya koymak") denir.
 

@@ -175,4 +175,4 @@ WEKA'da ayrıca `meta → GridSearch` (iki parametreyi birlikte tarar, Package M
 
 ---
 
-[← 19. Boyut Azaltma: PCA ve Öznitelik Seçimi](19-boyut-azaltma.md) · [İçindekiler](../Ders_Notu.md) · [21. Veri Sızıntısı →](21-veri-sizintisi.md)
+[← 19. Boyut Azaltma: Öznitelik Çıkarımı (PCA) ve Öznitelik Seçimi](19-boyut-azaltma.md) · [İçindekiler](../Ders_Notu.md) · [21. Veri Sızıntısı →](21-veri-sizintisi.md)
