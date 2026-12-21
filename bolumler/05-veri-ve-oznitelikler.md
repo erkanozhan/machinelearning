@@ -210,7 +210,7 @@ Lineer regresyon, SVM, sinir ağları gibi matematiksel modeller yalnızca **say
 
 **İkili öznitelikler:** "Evet" → `1`, "Hayır" → `0`.
 
-**Sıralı öznitelikler:** Sıra korunarak kodlanır: İlkokul=1, Lise=2, Lisans=3.
+**Sıralı öznitelikler:** Sıra korunarak kodlanır: İlkokul=1, Lise=2, Lisans=3. WEKA'da: `filters → unsupervised → attribute → OrdinalToNumeric`. Bu filtre, değerleri sıralı olan bir nominal özniteliği, sırasını koruyarak sayıya çevirir; böylece yalnızca sayısal veriyle çalışan algoritmalar da bu özniteliği kullanabilir. Sıranın doğru olması için ARFF dosyasındaki değerlerin küçükten büyüğe yazılmış olması gerekir: `{İlkokul, Lise, Lisans}`.
 
 **Nominal öznitelikler → One-Hot Encoding (Tekil Etkin Kodlama):** "Şehir" için İstanbul=1, Ankara=2, İzmir=3 dersek model "İzmir > Ankara" gibi **anlamsız bir sıralama** öğrenebilir. Bunun yerine her kategori için ayrı bir 0/1 sütunu açılır:
 

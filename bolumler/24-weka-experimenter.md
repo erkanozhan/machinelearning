@@ -45,9 +45,9 @@ diabetes    (100)      74.49       |   75.75          76.02 v
 
 *(Yukarıdaki sayılar okumayı göstermek için verilmiş bir örnektir; kendi deneyinizde değerler farklı olacaktır.)*
 
-> **ZeroR**'u her deneye ekleyin. Her örneğe en sık sınıfı söyleyen bu "hiçbir şey öğrenmeyen" model, **alt sınırdır**. Modeliniz ZeroR'dan anlamlı biçimde iyi değilse işe yarar bir şey öğrendiği gösterilemez.
+> **ZeroR**'u her deneye ekleyin. Her örneğe en sık sınıfı söyleyen bu "hiçbir şey öğrenmeyen" model, **alt sınırdır (baseline)**. Modeliniz ZeroR'dan anlamlı biçimde iyi değilse işe yarar bir şey öğrendiği gösterilemez.
 >
-> **OneR** (İng. *One Rule*: "tek kural") ZeroR'dan bir adım ileridir: Her öznitelik için ayrı bir kural kurar ve hatası en az olan **tek bir özniteliğin** kuralını model olarak seçer (WEKA: `rules → OneR`). ZeroR ile birlikte deneyin; modeliniz OneR'ı da geçemiyorsa, problemi tek bir öznitelik zaten büyük ölçüde açıklıyor demektir.
+> **OneR** (İng. *One Rule*: "tek kural"), sınıflandırma probleminin **basit bir çözümü olup olmadığını** gösterir. Her sütunu (özniteliği) tek tek ele alır ve yalnızca o sütunu kullanarak çıktıyı tahmin etmeye çalışır. Sonunda hatası en az olan **tek sütunun** kuralını model olarak seçer (WEKA: `rules → OneR`). ZeroR ile birlikte deneyin: Modeliniz OneR'ı da geçemiyorsa, problem tek bir sütunla zaten büyük ölçüde çözülebiliyor demektir.
 
 <details>
 <summary><b>Derinleşme (İleri Seviye): Neden "düzeltilmiş" t-testi?</b></summary>
