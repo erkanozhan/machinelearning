@@ -4,6 +4,8 @@
 
 Hayatta birçok şeyin birbiriyle ilişkili olduğunu gözlemleriz: Evin büyüklüğü arttıkça fiyatı artar, ders çalışma süresi arttıkça sınav notu yükselme eğilimindedir. **Lineer regresyon**, bir girdi ile sürekli bir çıktı arasındaki ilişkiyi bir **doğru** ile ifade eden, makine öğrenmesinin en temel modelidir.
 
+> **Değişkenlerin sırası:** Lineer model, değişkenler arasında bir **sıra** tanımlar: $x$ **neden** (bağımsız değişken, girdi), $y$ ise **sonuç** (bağımlı değişken, çıktı) olarak alınır. Model, "$x$ değişince $y$ nasıl değişir?" sorusunu cevaplar; ters yönü, yani $y$'den $x$'i tahmin etmeyi değil. *Örnek:* Çalışma süresi ($x$) sınav notunu ($y$) etkiler; tersi değil. Hangi değişkenin neden, hangisinin sonuç olduğuna veriye bakarak değil, **problem bilgisiyle** biz karar veririz.
+
 **Basit lineer regresyonun modeli (hipotezi; İng. *hypothesis*, Yun. *hypothesis*: "alta konan, varsayım"):**
 
 $$
